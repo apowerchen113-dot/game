@@ -1,0 +1,1 @@
+Enhanced chess project. See documentation in canvas.
